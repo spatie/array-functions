@@ -34,4 +34,14 @@ class ArrayMergeValuesTest extends TestCase
 
         $this->assertSame(array_merge_values([1, 1, 1], [2, 2, 2]), [1, 2]);
     }
+
+    /**
+     * @test
+     */
+    public function it_keeps_values_of_arrays_with_the_same_string_keys()
+    {
+        $this->assertSame(array_merge_values(['a' => 1, 'b' => 2], ['a' => 3, 'b' => 4]), [1, 2, 3, 4]);
+
+        $this->assertSame(array_merge_values(['a' => 1], ['a' => 1, 'b' => 2]), [1, 2]);
+    }
 }

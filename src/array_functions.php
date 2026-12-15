@@ -148,7 +148,7 @@ function array_split(array $array, $numberOfPieces = 2, $preserveKeys = false)
 function array_merge_values(array ...$arrays)
 {
     $allValues = array_reduce($arrays, static function ($carry, $array) {
-        return array_merge($carry, $array);
+        return array_merge($carry, array_values($array));
     }, []);
 
     return array_values(array_unique($allValues));
