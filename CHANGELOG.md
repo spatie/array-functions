@@ -2,6 +2,10 @@
 
 All notable changes to `array-functions` will be documented in this file
 
+## 1.9.6 - 2026-12-15
+
+- Keep all unique values in `array_merge_values` when input arrays share string keys. Thanks to [Moksh Upadhyay (@mokshupadhyay)](https://github.com/mokshupadhyay) for [#30](https://github.com/spatie/array-functions/pull/30).
+
 ## 1.9.3 - 2021-04-03
 
 - test enhancement and integrate GitHub Actions (#22)
