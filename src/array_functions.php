@@ -148,7 +148,6 @@ function array_split(array $array, $numberOfPieces = 2, $preserveKeys = false)
 function array_merge_values(array ...$arrays)
 {
     $allValues = array_reduce($arrays, static function ($carry, $array) {
-        // array_merge() overwrites string keys, which would silently drop values
         return array_merge($carry, array_values($array));
     }, []);
 
